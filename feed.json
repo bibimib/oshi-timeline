@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15575668261084",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "【先行発送】雪花ラミィ 1st LIVE “Promesse de neige” ライブグッズ",
+    "url": "https://shop.hololivepro.com/products/yukihanalamy_1stlive_promessedeneige_advancedshipping",
+    "price": "11700",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/270226_YukihanaLamy1st_JPTOP_2.png?v=1795763380",
+    "discoveredAt": "2026-11-29T16:31:53.012Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15579003388124",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "21120",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OtonoseKande_ouchiLIVE_banner_JP_261009_ol_2.png?v=1791527958",
     "discoveredAt": "2026-10-12T11:53:49.568Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15419945353436",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "【先行発送】Hakui Koyori 1st Live “Dream Spark”ライブグッズ",
-    "url": "https://shop.hololivepro.com/products/hakuikoyori_1stlive_dreamspark_advancedshipping",
-    "price": "13800",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261011_HakuiKoyori_1st_JP_02.png?v=1791525508",
-    "discoveredAt": "2026-10-11T16:45:45.673Z",
     "type": "shop"
   }
 ]
