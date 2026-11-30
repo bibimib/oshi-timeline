@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15579040579804",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "風真いろは 活動5周年記念",
+    "url": "https://shop.hololivepro.com/products/kazamairoha_anniversary_5th",
+    "price": "14740",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_KazamaIroha_5th_banner_JP_261125_ol_2.png?v=1795593595",
+    "discoveredAt": "2026-11-30T14:33:15.578Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-news-10059",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-13T19:24:11.613Z",
     "type": "info"
-  },
-  {
-    "id": "hololive-15420258517212",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "Hoshimachi Suisei Live “SuperNova: REBOOT” Blu-ray",
-    "url": "https://shop.hololivepro.com/products/hoshimachisuisei_live_supernovareboot_bluray",
-    "price": "9900",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/202600_SuperNovaREBOOT_banner_jp_1.jpg?v=1791533097",
-    "discoveredAt": "2026-10-13T17:01:40.169Z",
-    "type": "shop"
   }
 ]
