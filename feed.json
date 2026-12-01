@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15580252045532",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "【2次販売】Hakos Baelz 1st Concert “REGALIA”ライブグッズ",
+    "url": "https://shop.hololivepro.com/products/hakosbaelz_1stconcert_regalia_secondaryorder",
+    "price": "10200",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261201_HakosBaelz1st_JP_TOP.png?v=1795785288",
+    "discoveredAt": "2026-12-01T23:25:11.750Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15580312895708",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/Takane_Lui_1st_Live_REBELLION_Digital_Message_Board_JP1.png?v=1791957503",
     "discoveredAt": "2026-10-15T09:53:19.099Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10084",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar 10月21日(水) GLION ARENA KOBE公演 アップグレードエリア変更と返金対応のお知らせ",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10084",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-14T12:46:23.185Z",
-    "type": "news"
   }
 ]
