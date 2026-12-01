@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15580312895708",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "Secret Society holoX Anniversary Parade -Celestial-",
+    "url": "https://shop.hololivepro.com/products/hololiveholox_anniversary_2026",
+    "price": "3850",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_SecretSocietyholoXAnniversaryParade-Celestial-_banner_JP_261127_2.png?v=1796020443",
+    "discoveredAt": "2026-12-01T23:25:09.770Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15581585342684",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-14T12:46:23.185Z",
     "type": "news"
-  },
-  {
-    "id": "hololive-15422589305052",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive OFFICIAL CARD GAME スタートデッキ アソビ★まわり隊！ 推し 百灯キョーコ",
-    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_hsd20",
-    "price": "1980",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OCG_SD20-21_banner_JP_261007_ol_3.png?v=1791437016",
-    "discoveredAt": "2026-10-14T10:20:45.537Z",
-    "type": "shop"
   }
 ]
