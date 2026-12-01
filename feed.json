@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15581585342684",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "【再販売】　秘密結社holoX Live 2026「First MISSION」ライブグッズ",
+    "url": "https://shop.hololivepro.com/products/hololiveholox_live2026_firstmission_resale",
+    "price": "4000",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261116_holoX_live_goods_banner_1080x1080__E5_86_8D_E8_B2_A9.png?v=1795666797",
+    "discoveredAt": "2026-12-01T23:25:07.750Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15581623582940",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "1980",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OCG_SD20-21_banner_JP_261007_ol_3.png?v=1791437016",
     "discoveredAt": "2026-10-14T10:20:45.537Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15422702911708",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive OFFICIAL CARD GAME スタートデッキ アソビ★まわり隊！ 推し 熱千めら",
-    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_hsd21",
-    "price": "1980",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OCG_SD20-21_banner_JP_261007_ol_4.png?v=1791439681",
-    "discoveredAt": "2026-10-14T10:20:43.959Z",
     "type": "shop"
   }
 ]
