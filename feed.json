@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15581623582940",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "秘密結社holoX Live 2026「First MISSION」 Blu-ray",
+    "url": "https://shop.hololivepro.com/products/hololiveholox_live2026_firstmission_bluray",
+    "price": "9900",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holoX_LIVE_Blu-ray_banner-02_JP_1500x1500_1117.png?v=1795672094",
+    "discoveredAt": "2026-12-01T23:25:05.595Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15579083243740",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OCG_SD20-21_banner_JP_261007_ol_4.png?v=1791439681",
     "discoveredAt": "2026-10-14T10:20:43.959Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10085",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "「HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar」 特設サイト更新！「Puzzle Game」公開！",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10085",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-14T06:59:24.656Z",
-    "type": "news"
   }
 ]
