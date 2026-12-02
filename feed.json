@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10106",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "システムメンテナンス実施のお知らせ",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10106",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-02T12:10:26.756Z",
+    "type": "news"
+  },
+  {
     "id": "holomatome-e4adf965",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "1760",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_AN_RO_as_banner_JP_260814_2.png?v=1787299854",
     "discoveredAt": "2026-10-16T11:42:39.426Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15425369866460",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "ReGLOSS AR LIVE \"X-ReCHORD\"",
-    "url": "https://shop.hololivepro.com/products/regloss_arlive_xrechord",
-    "price": "1870",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_ReGLOSS_AR_banner_JP_260929_ol_2.png?v=1791524436",
-    "discoveredAt": "2026-10-16T11:42:37.548Z",
     "type": "shop"
   }
 ]
