@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-8392731951324",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "hololive friends with u ハコス・ベールズ",
+    "url": "https://shop.hololivepro.com/products/hololivefriendswithu_hakosbaelz",
+    "price": "3740",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_top_JP_Baelz.png?v=1715331421",
+    "discoveredAt": "2026-12-02T18:21:07.888Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-8983055302876",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "3500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/cbc/16731f99f9e2ca7160c0a4aebe15d.jpg",
     "discoveredAt": "2026-10-16T15:19:05.373Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-83244",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "星街すいせい ロゴTシャツ(ROCK IN JAPAN FESTIVAL 2026 ver.)",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-83244?ima=1903",
-    "price": "5500",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/da9/36569729f250441e0db9e995dc358.jpg",
-    "discoveredAt": "2026-10-16T15:19:03.746Z",
     "type": "shop"
   }
 ]
