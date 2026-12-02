@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-8983055302876",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "hololive friends with u ジジ・ムリン",
+    "url": "https://shop.hololivepro.com/products/gigimurin_hololivefriendswithu",
+    "price": "3740",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.20_top_GigiMurin.png?v=1750221364",
+    "discoveredAt": "2026-12-02T18:21:04.932Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-news-10106",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "5500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/da9/36569729f250441e0db9e995dc358.jpg",
     "discoveredAt": "2026-10-16T15:19:03.746Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-9581165084892",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "Regular Outfit holoAN アクリルスタンド",
-    "url": "https://shop.hololivepro.com/products/holoan_regularoutfit_acrylicstand",
-    "price": "1760",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_AN_RO_as_banner_JP_260814_2.png?v=1787299854",
-    "discoveredAt": "2026-10-16T11:42:39.426Z",
     "type": "shop"
   }
 ]
