@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-9006847557852",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "hololive friends with u 大神ミオ パーカー衣装",
+    "url": "https://shop.hololivepro.com/products/ookamimio_hololivefriendswithu_hoodieoutfit",
+    "price": "3740",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.21_top_OokamiMioHoodieOutfit.png?v=1752219950",
+    "discoveredAt": "2026-12-02T18:21:16.493Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-9006765867228",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-17T04:45:16.276Z",
     "type": "info"
-  },
-  {
-    "id": "suisei-shop-SSZS-83248",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "星街すいせい クリアラバーバンド(ROCK IN JAPAN FESTIVAL 2026 ver.)",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-83248?ima=1903",
-    "price": "1500",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/41f/703d5e557688a721e764d55507a99.jpg",
-    "discoveredAt": "2026-10-16T15:19:10.143Z",
-    "type": "shop"
   }
 ]
