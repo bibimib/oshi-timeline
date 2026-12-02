@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-9006674411740",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "hololive friends with u AZKi ドレス衣装",
+    "url": "https://shop.hololivepro.com/products/azki_hololivefriendswithu_dress",
+    "price": "3740",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.21_top_AZKiDress.png?v=1752211031",
+    "discoveredAt": "2026-12-02T18:21:18.561Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-9006847557852",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/Header_1_1_1e1fef6b-e7af-443a-8919-0d2ee80191ad.png?v=1791860692",
     "discoveredAt": "2026-10-18T12:16:38.187Z",
     "type": "shop"
-  },
-  {
-    "id": "holomatome-c01714a3",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【10/17予約開始】ホロライブ甲子園2026 開催記念アイテム：博衣こより/ 大神ミオ / 白銀ノエル / 宝鐘マリン / 尾丸ポルカ / 響咲リオナ",
-    "url": "https://merch-matome.com/koushien-2026/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-17T04:45:16.276Z",
-    "type": "info"
   }
 ]
