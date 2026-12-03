@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-6cab4ab7",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】星街すいせい / Midnight Grand Orchestra「Zer0 Grav1ty」：27年2月10日発売【店舗特典まとめ】",
+    "url": "https://merch-matome.com/zer0-grav1ty/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-03T13:40:17.340Z",
+    "type": "info"
+  },
+  {
     "id": "vspo-15530423189691",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2385,18 +2397,6 @@
     "price": "1320",
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/EC__BP05___1A.png?v=1789629507",
     "discoveredAt": "2026-10-18T16:13:14.480Z",
-    "type": "shop"
-  },
-  {
-    "id": "vspo-15421327278267",
-    "sourceKey": "vspo",
-    "sourceLabel": "ぶいすぽっ！",
-    "sourceColor": "#FF69B4",
-    "title": "【二次予約】Xross Stars EXスタートデッキ『ぶいすぽっ！』",
-    "url": "https://store.vspo.jp/products/xrossstars-exstarterdeck1-2",
-    "price": "1485",
-    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/EC__ST03.png?v=1789629538",
-    "discoveredAt": "2026-10-18T16:13:13.127Z",
     "type": "shop"
   }
 ]
