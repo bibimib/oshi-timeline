@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15594970513628",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "holoSynQ WINTER COLLECTION",
+    "url": "https://shop.hololivepro.com/products/holosynq_wintercollection",
+    "price": "11000",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/R_holo_holoSynQ_20HOL_banner_JP_261030_ol_2.png?v=1796100191",
+    "discoveredAt": "2026-12-04T18:49:21.342Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15592216690908",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/03_thumbnail_b87bac89-e40c-42c3-a139-ea37c2c9914e.png?v=1792141316",
     "discoveredAt": "2026-10-21T17:46:36.403Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10095",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "「HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar」 神戸公演！",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10095",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-21T05:38:54.512Z",
-    "type": "news"
   }
 ]
