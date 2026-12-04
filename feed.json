@@ -1,5 +1,17 @@
 [
   {
+    "id": "vspo-15530418667707",
+    "sourceKey": "vspo",
+    "sourceLabel": "ぶいすぽっ！",
+    "sourceColor": "#FF69B4",
+    "title": "Sail Beyond！～駛向更遠的彼方～ VSPO!聯動餐廳　ランダムチェキ風カード＆コンプリートBOX Vol.A~C",
+    "url": "https://store.vspo.jp/products/sail-beyond-03",
+    "price": "840",
+    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/03_thumbnail_492cd19c-cc05-4e49-b95a-a070fe6472b9.png?v=1796201000",
+    "discoveredAt": "2026-12-04T15:31:17.077Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530419224763",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/03_thumbnail_9dd126bd-ad6d-47cd-8b81-228965d07aae.png?v=1792141484",
     "discoveredAt": "2026-10-20T15:28:18.387Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10094",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "「KABUKICHO STELLAR TOWER」星詠み特設サイトオープン！ FC会員限定企画も実施♪",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10094",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-20T06:59:56.398Z",
-    "type": "news"
   }
 ]
