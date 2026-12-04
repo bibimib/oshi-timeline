@@ -1,5 +1,17 @@
 [
   {
+    "id": "vspo-15530436493499",
+    "sourceKey": "vspo",
+    "sourceLabel": "ぶいすぽっ！",
+    "sourceColor": "#FF69B4",
+    "title": "VSPO! LOOK SEASON Vol.5 Accessories",
+    "url": "https://store.vspo.jp/products/season-vol-5-accessories",
+    "price": "4500",
+    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/other_thumbnail.jpg?v=1796011344",
+    "discoveredAt": "2026-12-04T06:54:51.005Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15592525988060",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-18T17:27:01.645Z",
     "type": "info"
-  },
-  {
-    "id": "vspo-15421326819515",
-    "sourceKey": "vspo",
-    "sourceLabel": "ぶいすぽっ！",
-    "sourceColor": "#FF69B4",
-    "title": "【二次予約】Xross Stars ブースターパック第5弾『Ignition Vortex』(BOX)",
-    "url": "https://store.vspo.jp/products/https-store-vspo-jp-products-xrossstars-ignitionvortex-box2",
-    "price": "5700",
-    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/EC__BP05.png?v=1789629219",
-    "discoveredAt": "2026-10-18T16:13:18.748Z",
-    "type": "shop"
   }
 ]
