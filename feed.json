@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-17c2f53e",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【12/19〜】「ホロライブ “墨彩の宵”フェア ～推すならば 願って魅せよう ホロライブ～」 オリジナルグッズ発売・アニメイトフェア開催",
+    "url": "https://merch-matome.com/animate-fair-2612/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-04T08:40:00.415Z",
+    "type": "info"
+  },
+  {
     "id": "vspo-15530428235963",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2385,18 +2397,6 @@
     "price": null,
     "image": null,
     "discoveredAt": "2026-10-19T11:49:14.307Z",
-    "type": "news"
-  },
-  {
-    "id": "suisei-news-10092",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "【ファンクラブ限定 抽選受付】 「星詠み ぱじゃまぱーてぃー Vol.2」＜大分公演＞",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10092",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-19T11:49:12.240Z",
     "type": "news"
   }
 ]
