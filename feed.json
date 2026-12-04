@@ -1,5 +1,17 @@
 [
   {
+    "id": "vspo-15530420502715",
+    "sourceKey": "vspo",
+    "sourceLabel": "ぶいすぽっ！",
+    "sourceColor": "#FF69B4",
+    "title": "Sail Beyond！～駛向更遠的彼方～ VSPO!聯動餐廳　ミニプレート",
+    "url": "https://store.vspo.jp/products/sail-beyond-06",
+    "price": "1740",
+    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/03_thumbnail_b25329c8-ca43-4b13-a52e-07156221f5fb.png?v=1796202264",
+    "discoveredAt": "2026-12-04T15:31:10.118Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-news-10109",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/03_thumbnail_928a0174-9450-4828-b20e-f92269def0d8.png?v=1791883098",
     "discoveredAt": "2026-10-19T17:57:40.011Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10093",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar 11月7日（土）IGアリーナ公演・11月12日（木）マリンメッセ福岡A館公演 アップグレードエリア変更と返金対応のお知らせ",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10093",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-19T11:49:15.806Z",
-    "type": "news"
   }
 ]
