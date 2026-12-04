@@ -1,5 +1,17 @@
 [
   {
+    "id": "vspo-15530435772603",
+    "sourceKey": "vspo",
+    "sourceLabel": "ぶいすぽっ！",
+    "sourceColor": "#FF69B4",
+    "title": "VSPO! LOOK SEASON Vol.5",
+    "url": "https://store.vspo.jp/products/season-vol-5",
+    "price": "14000",
+    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/apparel_thumbnail.jpg?v=1796009800",
+    "discoveredAt": "2026-12-04T06:54:53.144Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530436493499",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_GigiMurin_BC_banner_JP_261009_2.png?v=1791958627",
     "discoveredAt": "2026-10-19T05:17:32.648Z",
     "type": "shop"
-  },
-  {
-    "id": "holomatome-38bf3104",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【予約受付中】それゆけ!! 魔界学校 上巻・下巻：26年12月7日発売",
-    "url": "https://merch-matome.com/soreyuke-makaigakkou/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-18T17:27:01.645Z",
-    "type": "info"
   }
 ]
