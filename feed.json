@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15592216690908",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "クレイジー・オリー 活動6周年記念",
+    "url": "https://shop.hololivepro.com/products/kureijiollie_anniversary_6th",
+    "price": "21780",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_KureijiOllie_6th_banner_JP_261126_ol_2.png?v=1796016012",
+    "discoveredAt": "2026-12-04T18:49:19.725Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530417225915",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-21T05:38:54.512Z",
     "type": "news"
-  },
-  {
-    "id": "vspo-10317468565691",
-    "sourceKey": "vspo",
-    "sourceLabel": "ぶいすぽっ！",
-    "sourceColor": "#FF69B4",
-    "title": "花芽すみれ　8周年記念2026",
-    "url": "https://store.vspo.jp/products/kagasumire-ani8th",
-    "price": "10500",
-    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/thumbnail_75540ed8-f61e-4f8a-9071-4fd1fef9574b.png?v=1791881113",
-    "discoveredAt": "2026-10-20T15:28:22.343Z",
-    "type": "shop"
   }
 ]
