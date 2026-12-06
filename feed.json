@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-89189",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "名探偵プリキュア×星街すいせい Special Collaboration カードホルダー",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-89189?ima=5911",
+    "price": "2500",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/172/9d37c2da5fe61e97d9fd46212270d.jpg",
+    "discoveredAt": "2026-12-06T16:59:15.975Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-89188",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_autumnstreet_banner_JP_261005_2.png?v=1792404654",
     "discoveredAt": "2026-10-23T10:20:14.698Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10096",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "【重要】2026/10/21(水)22:30～緊急メンテナンス実施のお知らせ",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10096",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-22T17:48:59.189Z",
-    "type": "news"
   }
 ]
