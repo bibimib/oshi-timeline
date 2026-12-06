@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-89193",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "名探偵プリキュア×星街すいせい Special Collaboration スウェット ~Sky Blue~",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-89193?ima=5911",
+    "price": "8000",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/e7c/b08c090e20bfb44efc0bb2fa8d0ae.jpg",
+    "discoveredAt": "2026-12-06T16:59:21.301Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-89191",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261023_Travel_to_Indonesia_JP_02.png?v=1792378394",
     "discoveredAt": "2026-10-23T15:12:03.711Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10058",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "【Q&A】回答を公開！",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10058",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-23T10:51:48.992Z",
-    "type": "news"
   }
 ]
