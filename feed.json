@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-89190",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "名探偵プリキュア×星街すいせい Special Collaboration アクリルスタンド",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-89190?ima=5911",
+    "price": "3000",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/fbc/0aabd8660c0c12a91d420d7997d4d.jpg",
+    "discoveredAt": "2026-12-06T16:59:17.705Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-89189",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-23T10:51:46.876Z",
     "type": "news"
-  },
-  {
-    "id": "hololive-9281670054108",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive Seasonal Days オータムストリート",
-    "url": "https://shop.hololivepro.com/products/hololiveseasonaldays_autumnstreet",
-    "price": "1980",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_autumnstreet_banner_JP_261005_2.png?v=1792404654",
-    "discoveredAt": "2026-10-23T10:20:14.698Z",
-    "type": "shop"
   }
 ]
