@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15553557987548",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "癒月ちょこ 新衣装記念2026",
+    "url": "https://shop.hololivepro.com/products/yuzukichoco_newoutfit_2026",
+    "price": "22000",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_banner_YuzukiChoco_OF_JP_261118_2.png?v=1796277222",
+    "discoveredAt": "2026-12-06T16:29:02.681Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15598638727388",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-22T15:25:20.411Z",
     "type": "info"
-  },
-  {
-    "id": "hololive-15446208774364",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive OFFICIAL CARD GAME クリスマススペシャルセット2026",
-    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_christmasspecialset2026",
-    "price": "8800",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololiveOFFICIALCARDGAME_Christmas_JP_1.png?v=1792555952",
-    "discoveredAt": "2026-10-22T10:19:57.114Z",
-    "type": "shop"
   }
 ]
