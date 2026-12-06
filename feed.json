@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-89187",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "名探偵プリキュア×星街すいせい Special Collaboration 缶バッジ",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-89187?ima=5911",
+    "price": "1200",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/5ad/81110351f1698432553682e7eb077.jpg",
+    "discoveredAt": "2026-12-06T16:59:11.962Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15553557987548",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-22T17:48:56.926Z",
     "type": "news"
-  },
-  {
-    "id": "holomatome-7976d4f4",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【10/23予約開始】figma 大神ミオ：27年7月発売",
-    "url": "https://merch-matome.com/figma-mio/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-22T15:25:20.411Z",
-    "type": "info"
   }
 ]
