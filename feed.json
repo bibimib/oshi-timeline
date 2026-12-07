@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15597377618140",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "大神ミオ 3rd Album『WOLFMARE』通常盤",
+    "url": "https://shop.hololivepro.com/products/ookamimio_3rdalbum_wolfmare_regular",
+    "price": "3850",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261207_Mio_3rdAL_Regular_SQ_JP.png?v=1796294278",
+    "discoveredAt": "2026-12-07T14:17:37.925Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15598822588636",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "3500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/12a/0e40bfc5f22fa41ac34bb36f01098.jpg",
     "discoveredAt": "2026-10-24T13:15:23.953Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15441002660060",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "Compass Horizon",
-    "url": "https://shop.hololivepro.com/products/compasshorizon",
-    "price": "4400",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Compass_20Horizon_banner_JP_261019_2.png?v=1792406546",
-    "discoveredAt": "2026-10-23T15:12:06.054Z",
     "type": "shop"
   }
 ]
