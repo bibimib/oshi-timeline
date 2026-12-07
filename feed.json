@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15598822588636",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "大神ミオ 活動8周年記念",
+    "url": "https://shop.hololivepro.com/products/ookamimio_anniversary_8th",
+    "price": "16500",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_BC_banner_Ookami_20Mio_JP_261127_ol_2.png?v=1796203448",
+    "discoveredAt": "2026-12-07T14:17:35.306Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-89193",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "4400",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Compass_20Horizon_banner_JP_261019_2.png?v=1792406546",
     "discoveredAt": "2026-10-23T15:12:06.054Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15446131310812",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "ホロライブ Travel to Indonesia ボイスドラマ",
-    "url": "https://shop.hololivepro.com/products/hololive_audiodrama_traveltoindonesia",
-    "price": "4500",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261023_Travel_to_Indonesia_JP_02.png?v=1792378394",
-    "discoveredAt": "2026-10-23T15:12:03.711Z",
     "type": "shop"
   }
 ]
