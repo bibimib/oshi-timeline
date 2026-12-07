@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15597274661084",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "大神ミオ 3rd Album『WOLFMARE』完全生産限定盤",
+    "url": "https://shop.hololivepro.com/products/ookamimio_3rdalbum_wolfmare_limited",
+    "price": "9900",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261207_Mio_3rdAL_Limited_SQ1_JP.png?v=1796294278",
+    "discoveredAt": "2026-12-07T14:17:40.456Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15597377618140",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "2000",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/b71/ee8112dcf1f9391bbd5467ce5689e.jpg",
     "discoveredAt": "2026-10-24T13:15:26.059Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-83446",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "Halloween たこやきフィギュア",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-83446?ima=1523",
-    "price": "3500",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/12a/0e40bfc5f22fa41ac34bb36f01098.jpg",
-    "discoveredAt": "2026-10-24T13:15:23.953Z",
     "type": "shop"
   }
 ]
