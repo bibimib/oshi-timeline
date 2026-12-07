@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10111",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "【同行者登録受付】 「星詠み ぱじゃまぱーてぃー Vol.2」＜大分公演＞",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10111",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-07T14:43:45.484Z",
+    "type": "news"
+  },
+  {
     "id": "hololive-15597274661084",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "2500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/5fd/55e81dd1c98ef1bcb763428160429.jpg",
     "discoveredAt": "2026-10-24T13:15:27.706Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-83447",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "Halloween ロゴキーホルダー",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-83447?ima=1523",
-    "price": "2000",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/b71/ee8112dcf1f9391bbd5467ce5689e.jpg",
-    "discoveredAt": "2026-10-24T13:15:26.059Z",
     "type": "shop"
   }
 ]
