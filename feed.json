@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-3b96c36c",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】大神ミオ ／ 3rdアルバム『WOLFMARE』【店舗特典まとめ】：27年2月24日発売",
+    "url": "https://merch-matome.com/walfmare/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-07T15:57:19.868Z",
+    "type": "info"
+  },
+  {
     "id": "suisei-news-10110",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "1500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/275/48ef4d424f676dc5c1b5335534a46.jpg",
     "discoveredAt": "2026-10-24T13:15:30.937Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-83449",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "Halloween 缶バッジ",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-83449?ima=1523",
-    "price": "500",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/f8e/4f40954d63cc650178a05efd9cc90.jpg",
-    "discoveredAt": "2026-10-24T13:15:29.415Z",
     "type": "shop"
   }
 ]
