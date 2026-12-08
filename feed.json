@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10112",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "MAJOR DEBUT SINGLE「だって僕は」星詠み特設サイトオープン！",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10112",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-08T15:09:06.630Z",
+    "type": "news"
+  },
+  {
     "id": "hololive-15605335261404",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "25000",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/6ce/c11e20dbb75f99fbddb5ed707d600.jpg",
     "discoveredAt": "2026-10-24T13:15:34.333Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-83451",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "Halloween ポスター",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-83451?ima=1523",
-    "price": "1200",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/6ea/54f08be20226d469945b2589a2d7f.jpg",
-    "discoveredAt": "2026-10-24T13:15:32.577Z",
     "type": "shop"
   }
 ]
