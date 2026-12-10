@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-d2e84dc0",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】ねんどろいど オーロ・クロニー：27年6月発売",
+    "url": "https://merch-matome.com/nendo-kronii/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-10T07:02:17.411Z",
+    "type": "info"
+  },
+  {
     "id": "hololive-15607586881756",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/Header_1_1_d4ab824f-d974-451e-b95b-1d2e2f55a24d.png?v=1792982572",
     "discoveredAt": "2026-10-26T11:52:26.263Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10099",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "星街すいせい×東急歌舞伎町タワー「KABUKICHO STELLAR TOWER」デジタル抽選会期間延長のお知らせ",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10099",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-26T07:18:37.043Z",
-    "type": "news"
   }
 ]
