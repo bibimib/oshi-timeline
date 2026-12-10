@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15607586881756",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ねんどろいど オーロ・クロニー",
+    "url": "https://shop.hololivepro.com/products/ourokronii_nendoroid",
+    "price": "8900",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/nendoroid_ourokronii_sp_jp.jpg?v=1796372498",
+    "discoveredAt": "2026-12-10T03:33:56.069Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530430496955",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-26T07:18:37.043Z",
     "type": "news"
-  },
-  {
-    "id": "hololive-15417138479324",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "AZKi メンバー限定グッズ2026",
-    "url": "https://shop.hololivepro.com/products/azki_memberexclusive_2026",
-    "price": "4290",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_AZKi_members_only_banner_JP_261020_ol_2.png?v=1792494131",
-    "discoveredAt": "2026-10-24T13:23:44.273Z",
-    "type": "shop"
   }
 ]
