@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15613599252700",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "りりらでん 活動3周年記念グッズ",
+    "url": "https://shop.hololivepro.com/products/ririkaraden_anniversary_3rd",
+    "price": "25300",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_ririraden_3thgoods_banner_JP_261208_2.png?v=1796815616",
+    "discoveredAt": "2026-12-10T18:49:57.804Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530429644987",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2385,18 +2397,6 @@
     "price": "9900",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_holoLounge_vol.1_banner_JP_261014_ol_5.png?v=1792037930",
     "discoveredAt": "2026-10-26T12:52:43.187Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15437428850908",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "holoLounge vol.1 ゲーミングチェア 風真いろは",
-    "url": "https://shop.hololivepro.com/products/hololounge_vol1_gamingchair_kazamairoha",
-    "price": "72600",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_holoLounge_vol.1_banner_JP_261022_ol_4.png?v=1792722142",
-    "discoveredAt": "2026-10-26T12:52:41.291Z",
     "type": "shop"
   }
 ]
