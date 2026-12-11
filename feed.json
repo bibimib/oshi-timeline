@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10114",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "【重要】2026年12月14日(月)23:00～ システムメンテナンス実施のお知らせ",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10114",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-11T11:19:59.194Z",
+    "type": "news"
+  },
+  {
     "id": "suisei-news-10113",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "2200",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OkaburiMascot_vol5_banner_JP_261006_ol_2.png?v=1792135466",
     "discoveredAt": "2026-10-26T12:52:48.940Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15437460340956",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "holoLounge vol.1 チェアマット ラプラス・ダークネス",
-    "url": "https://shop.hololivepro.com/products/hololounge_vol1_chairmat_la-darknesss",
-    "price": "9900",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_holoLounge_vol.1_banner_JP_261014_ol_5.png?v=1792037930",
-    "discoveredAt": "2026-10-26T12:52:47.140Z",
     "type": "shop"
   }
 ]
