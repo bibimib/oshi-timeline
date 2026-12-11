@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10113",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "「HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar」兵庫・愛知・福岡公演のアップグレードエリア変更に伴う返金申請のご案内",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10113",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-11T11:19:57.338Z",
+    "type": "news"
+  },
+  {
     "id": "hololive-8723761889500",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "9900",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_holoLounge_vol.1_banner_JP_261014_ol_5.png?v=1792037930",
     "discoveredAt": "2026-10-26T12:52:47.140Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15437353812188",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "holoLounge vol.1 ゲーミングチェア ラプラス・ダークネス",
-    "url": "https://shop.hololivepro.com/products/hololounge_vol1_gamingchair_la-darknesss",
-    "price": "72600",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_holoLounge_vol.1_banner_JP_261022_ol_3.png?v=1792722142",
-    "discoveredAt": "2026-10-26T12:52:45.120Z",
     "type": "shop"
   }
 ]
