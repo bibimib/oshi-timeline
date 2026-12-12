@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15620628054236",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "hololive GAMERS Anniversary Parade -Celestial-",
+    "url": "https://shop.hololivepro.com/products/hololivegamers_anniversary_2026",
+    "price": "3850",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_GAMERS_AnniversaryParade2026_JP_261207_2.png?v=1796781267",
+    "discoveredAt": "2026-12-12T17:21:46.798Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15613924704476",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_banner_Omaru_20Polka_6th_JP_261019_2.png?v=1792546104",
     "discoveredAt": "2026-10-26T18:53:45.515Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10083",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "【Radio】#012 「ツアーあるないQ＆A」公開！",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10083",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-10-26T14:45:11.433Z",
-    "type": "news"
   }
 ]
