@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15613924704476",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "こぼ・かなえる 誕生日記念2026",
+    "url": "https://shop.hololivepro.com/products/kobokanaeru_birthday_2026",
+    "price": "15400",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_KoboKanaeru_BC_bunner_JP_261204_ol_2.png?v=1796901107",
+    "discoveredAt": "2026-12-12T17:21:45.049Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-news-10114",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-10-26T14:45:11.433Z",
     "type": "news"
-  },
-  {
-    "id": "hololive-15440347103452",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "Lovely Okaburi Mascot Series vol.5",
-    "url": "https://shop.hololivepro.com/products/hololive_lovelyokaburimascot_vol5",
-    "price": "2200",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_OkaburiMascot_vol5_banner_JP_261006_ol_2.png?v=1792135466",
-    "discoveredAt": "2026-10-26T12:52:48.940Z",
-    "type": "shop"
   }
 ]
