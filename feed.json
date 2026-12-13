@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15616961052892",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "百鬼あやめ 誕生日記念2026",
+    "url": "https://shop.hololivepro.com/products/nakiriayame_birthday_2026",
+    "price": "22000",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_NakiriAyame_BC_banner_JP_261204_ol_2.png?v=1796689641",
+    "discoveredAt": "2026-12-13T22:28:45.831Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15617565589724",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "3740",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.16_top_ShioriNovella.png?v=1728629087",
     "discoveredAt": "2026-10-27T12:46:15.469Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-8761450660060",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive friends with u 古石ビジュー",
-    "url": "https://shop.hololivepro.com/products/hololivefriendswithu_kosekibijou",
-    "price": "3740",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.16_top_KosekiBijou.png?v=1728629122",
-    "discoveredAt": "2026-10-27T12:46:13.803Z",
     "type": "shop"
   }
 ]
