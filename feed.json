@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15617565589724",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "シオリ・ノヴェラ シスター・シオリのサンデー・クリアランスグッズ",
+    "url": "https://shop.hololivepro.com/products/shiorinovella_sistershiori_sundayclearance",
+    "price": "17050",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_SisterShiori_banner_JP_261210_2.png?v=1796901850",
+    "discoveredAt": "2026-12-13T06:55:41.454Z",
+    "type": "shop"
+  },
+  {
     "id": "holomatome-83b1ac20",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "3740",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.16_top_KosekiBijou.png?v=1728629122",
     "discoveredAt": "2026-10-27T12:46:13.803Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15456237813980",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "ホロ活 for Business vol.2",
-    "url": "https://shop.hololivepro.com/products/hololive_holokatsu_forbusiness_vol2",
-    "price": "18480",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_holo_Business_banner_JP_261027_2.png?v=1792747709",
-    "discoveredAt": "2026-10-27T12:46:11.985Z",
     "type": "shop"
   }
 ]
