@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-4f2231c1",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【27年4月】グッズ予定まとめ",
+    "url": "https://merch-matome.com/goods-apr27/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-14T05:11:19.072Z",
+    "type": "info"
+  },
+  {
     "id": "holomatome-d5915e43",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "3740",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.22_top_KikiraraVivi.png?v=1763088433",
     "discoveredAt": "2026-10-27T12:46:21.198Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-8761450758364",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive friends with u フワワ・アビスガード",
-    "url": "https://shop.hololivepro.com/products/hololivefriendswithu_fuwawaabyssgard",
-    "price": "3740",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.16_top_FuwawaAbyssgard.png?v=1728629196",
-    "discoveredAt": "2026-10-27T12:46:19.637Z",
     "type": "shop"
   }
 ]
