@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15620997710044",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "Situation hololive -Your Birthday-",
+    "url": "https://shop.hololivepro.com/products/situationhololive_yourbirthday",
+    "price": "7150",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Situation_hololive_-Your_20Birthday-_banner_JP_1208_ol_2.png?v=1796788361",
+    "discoveredAt": "2026-12-14T10:07:36.253Z",
+    "type": "shop"
+  },
+  {
     "id": "holomatome-4f2231c1",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "3740",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.16_top_MococoAbyssgard.png?v=1728629248",
     "discoveredAt": "2026-10-27T12:46:23.938Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-9142506586332",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive friends with u 綺々羅々ヴィヴィ",
-    "url": "https://shop.hololivepro.com/products/kikiraravivi_hololivefriendswithu",
-    "price": "3740",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.22_top_KikiraraVivi.png?v=1763088433",
-    "discoveredAt": "2026-10-27T12:46:21.198Z",
     "type": "shop"
   }
 ]
