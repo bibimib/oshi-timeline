@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15626652614876",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ホロドリ アクリルジオラマスタンド ソーダポップラグーンver.",
+    "url": "https://shop.hololivepro.com/products/holodori_acrylicdioramastand_sodapoplagoon",
+    "price": "3300",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holodori___jp.png?v=1796890138",
+    "discoveredAt": "2026-12-14T10:07:39.840Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15626749444316",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "4400",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261029_miko2nd_EC_secondary_top_01_JP.png?v=1793091065",
     "discoveredAt": "2026-10-29T15:38:32.020Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-9142506127580",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive friends with u 輪堂千速",
-    "url": "https://shop.hololivepro.com/products/rindochihaya_hololivefriendswithu",
-    "price": "3740",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/hololivefriends_vol.22_top_RindoChihaya.png?v=1763088200",
-    "discoveredAt": "2026-10-27T12:46:25.451Z",
     "type": "shop"
   }
 ]
