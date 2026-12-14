@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15626471571676",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ホロドリ 3層アクリルパネル ソーダポップラグーンver.",
+    "url": "https://shop.hololivepro.com/products/holodori_3layeredacrylicpanel_sodapoplagoon",
+    "price": "5500",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holodori__E3_82_A2_E3_82_AF_E3_83_AA_E3_83_AB_E3_83_8F_E3_82_9A_E3_83_8D_E3_83_AB__E3_82_A8_E3_83_AA_E3_82_A23_E8_A1_A8_E7_B4_99_jp.png?v=1796885270",
+    "discoveredAt": "2026-12-14T10:07:41.368Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15626652614876",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "7700",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261029_Sakuramiko_1st_LP_SQ01_JP.png?v=1793086125",
     "discoveredAt": "2026-10-29T15:38:34.210Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15463401881820",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "【2次販売】さくらみこ 2nd Live “Blooming Parade!!”ライブグッズ",
-    "url": "https://shop.hololivepro.com/products/sakuramiko_2ndlive_bloomingparade_secondaryorder",
-    "price": "4400",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261029_miko2nd_EC_secondary_top_01_JP.png?v=1793091065",
-    "discoveredAt": "2026-10-29T15:38:32.020Z",
     "type": "shop"
   }
 ]
