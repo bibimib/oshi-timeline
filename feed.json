@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10078",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "【Q&A】回答を公開！",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10078",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-15T12:23:40.354Z",
+    "type": "news"
+  },
+  {
     "id": "hololive-15625362931932",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "1760",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_GURU_GROOVE_01_banner_JP_261021_ol_2.png?v=1792981617",
     "discoveredAt": "2026-10-30T11:42:35.445Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15458422948060",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "さくらみこ 活動8周年記念",
-    "url": "https://shop.hololivepro.com/products/sakuramiko_anniversary_8th",
-    "price": "14630",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Sakura_20Miko_8th_banner_JP_1022_2.png?v=1792752373",
-    "discoveredAt": "2026-10-29T15:38:35.915Z",
     "type": "shop"
   }
 ]
