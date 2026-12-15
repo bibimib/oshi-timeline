@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-a89b90d8",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】hololive OFFICIAL CARD GAME ハイパフォーマンスデッキ「推し 響咲リオナ」「推し 桃鈴ねね」：27年2月12日",
+    "url": "https://merch-matome.com/high-performance-holoca/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-15T16:54:56.323Z",
+    "type": "info"
+  },
+  {
     "id": "suisei-news-10115",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "2200",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/Roboco_1stALPONver_top_261027.png?v=1793161179",
     "discoveredAt": "2026-10-30T17:12:11.786Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15466327965916",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "-Art Selection- 癒月ちょこ",
-    "url": "https://shop.hololivepro.com/products/yuzukichoco_artselection",
-    "price": "550",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Artselection_banner_YuzukiChoco_JP_261019_ol_2.png?v=1793069938",
-    "discoveredAt": "2026-10-30T11:42:37.352Z",
     "type": "shop"
   }
 ]
