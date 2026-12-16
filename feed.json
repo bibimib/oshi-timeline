@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15624395686108",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "水宮枢 観察者グッズ",
+    "url": "https://shop.hololivepro.com/products/mizumiyasu_observer",
+    "price": "15400",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_BC_banner_Mizumiya_20Su_JP_261208_ol_2.png?v=1796865541",
+    "discoveredAt": "2026-12-16T03:07:18.885Z",
+    "type": "shop"
+  },
+  {
     "id": "holomatome-a89b90d8",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "1980",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_banner_holoKitchen_20COOKING_20PROJECT_5th_JP_261022_2.png?v=1792748757",
     "discoveredAt": "2026-10-31T06:37:29.107Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15466263707868",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "ロボ子さん 1st Album『Jewel Memory』Ponあるばむ",
-    "url": "https://shop.hololivepro.com/products/robocosan_1stalbum_jewelmemory_ponalbum",
-    "price": "2200",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/Roboco_1stALPONver_top_261027.png?v=1793161179",
-    "discoveredAt": "2026-10-30T17:12:11.786Z",
     "type": "shop"
   }
 ]
