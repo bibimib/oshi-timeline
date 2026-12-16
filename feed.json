@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15626352558300",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "【2次販売】鷹嶺ルイ1stライブ \"REBELLION\"ライブグッズ",
+    "url": "https://shop.hololivepro.com/products/takanelui_1stlive_rebellion_secondaryorder",
+    "price": "3630",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261216_Lui1st_JP_TOP2.png?v=1797253005",
+    "discoveredAt": "2026-12-16T14:12:23.181Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15617048150236",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "0",
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/Header_1_1_ff047752-8530-44b6-b3e2-e7724c0d47c7.png?v=1792986256",
     "discoveredAt": "2026-11-01T15:35:24.311Z",
-    "type": "shop"
-  },
-  {
-    "id": "vspo-15433356673211",
-    "sourceKey": "vspo",
-    "sourceLabel": "ぶいすぽっ！",
-    "sourceColor": "#FF69B4",
-    "title": "甘結もか　2周年記念2026　直筆サイン入りポストカード抽選応募ページ",
-    "url": "https://store.vspo.jp/products/amayuimoka-ani2nd-postcard",
-    "price": "0",
-    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/Header_1_1_b68b3aaa-8deb-4be3-999d-c8fa2b50264c.png?v=1793246507",
-    "discoveredAt": "2026-11-01T15:35:22.216Z",
     "type": "shop"
   }
 ]
