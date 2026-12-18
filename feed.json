@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15624321859804",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ランダム箔押し缶バッジ 正月衣装ver.（ReGLOSS＋FLOW GLOW）",
+    "url": "https://shop.hololivepro.com/products/reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit",
+    "price": "660",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261127_holo_shogatu_badge_banner_2BRLFG_1080x1080_JP_01.png?v=1796868848",
+    "discoveredAt": "2026-12-18T14:59:28.895Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-9193216344284",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": null,
     "image": null,
     "discoveredAt": "2026-11-04T15:37:56.383Z",
-    "type": "info"
-  },
-  {
-    "id": "holomatome-90cf78ff",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【発売中】さくらみこ スポーツ報知  2026年10月29日付",
-    "url": "https://merch-matome.com/sports-houchi261029/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-04T15:37:54.893Z",
     "type": "info"
   }
 ]
