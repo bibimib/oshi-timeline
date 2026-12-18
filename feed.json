@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15648440877276",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」  デジタルメッセージボード",
+    "url": "https://shop.hololivepro.com/products/ayafubumi_1stlive_hyakkaryoranayafubumi_digitalmessageboard",
+    "price": "3000",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/ayafubumi_messageboard_ec_thumbnail_1500x1500_01.png?v=1797326379",
+    "discoveredAt": "2026-12-18T08:12:12.602Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15631242002652",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-11-04T15:37:49.448Z",
     "type": "info"
-  },
-  {
-    "id": "hololive-15474534547676",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "Hakui Koyori 1st Live “Dream Spark” デジタルメッセージボード",
-    "url": "https://shop.hololivepro.com/products/hakuikoyori_1stlive_dreamspark_digitalmessageboard",
-    "price": "3000",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/koyori1st_messageboard_ec_thumbnail_1500x1500_01.png?v=1793604567",
-    "discoveredAt": "2026-11-04T09:41:16.396Z",
-    "type": "shop"
   }
 ]
