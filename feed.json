@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-d32f5d10",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【再販・予約受付中】宝鐘マリン 1/7スケールフィギュア：27年10月発売",
+    "url": "https://merch-matome.com/1-7scale_marine/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-18T05:43:06.561Z",
+    "type": "info"
+  },
+  {
     "id": "hololive-15652681122012",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "15180",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_NekomataOkayu_BC_banner_JP_1027_ol_2.png?v=1793158037",
     "discoveredAt": "2026-11-02T20:16:33.369Z",
-    "type": "shop"
-  },
-  {
-    "id": "vspo-15433357590715",
-    "sourceKey": "vspo",
-    "sourceLabel": "ぶいすぽっ！",
-    "sourceColor": "#FF69B4",
-    "title": "蝶屋はなび　2周年記念2026",
-    "url": "https://store.vspo.jp/products/choyahanabi-ani2nd",
-    "price": "12300",
-    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/Header_1_1_5c43a3cf-2d29-4f77-8b70-3ba7ab619d69.png?v=1792986537",
-    "discoveredAt": "2026-11-02T11:50:08.173Z",
     "type": "shop"
   }
 ]
