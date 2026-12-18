@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-57f66e01",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【1/09開始】一番くじ ホロライブ ～Fairy tale Style～",
+    "url": "https://merch-matome.com/1ban-fairy-tale/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-18T05:43:08.667Z",
+    "type": "info"
+  },
+  {
     "id": "holomatome-d32f5d10",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "10000",
     "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/Header_1_1_dd01a0c1-9713-4246-8832-d20be17f0745.png?v=1793246425",
     "discoveredAt": "2026-11-02T21:04:07.351Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15470919418076",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "猫又おかゆ 活動7周年記念",
-    "url": "https://shop.hololivepro.com/products/nekomataokayu_anniversary_7th",
-    "price": "15180",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_NekomataOkayu_BC_banner_JP_1027_ol_2.png?v=1793158037",
-    "discoveredAt": "2026-11-02T20:16:33.369Z",
     "type": "shop"
   }
 ]
