@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15646730158300",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "【再販】1/7 スケールフィギュア 宝鐘マリン",
+    "url": "https://shop.hololivepro.com/products/houshoumarine_1-7scalefigure",
+    "price": "31800",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/houshou_marine_sp_jp.jpg?v=1797207657",
+    "discoveredAt": "2026-12-18T08:12:15.040Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15648440877276",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": null,
     "image": null,
     "discoveredAt": "2026-11-04T15:37:51.147Z",
-    "type": "info"
-  },
-  {
-    "id": "holomatome-b04b9690",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【予約受付中】一伊那尓栖 PCケース・キーキャップ／Ninomae Ina’nis HYTE Y70 Ti  /  Keycap + Mousepad",
-    "url": "https://merch-matome.com/hyte-ina/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-04T15:37:49.448Z",
     "type": "info"
   }
 ]
