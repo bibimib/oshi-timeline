@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-079fff30",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】hololive OFFICIAL CARD GAME オフィシャルホロカアクリルカードローダー 白上フブキ / 星街すいせい / 不知火フレア / 尾丸ポルカ / 黒上フブキ / ナイラ：27年4月23日発売",
+    "url": "https://merch-matome.com/acryl-loader-kingdom/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-19T17:46:36.984Z",
+    "type": "info"
+  },
+  {
     "id": "hololive-15624321859804",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_3.png?v=1793355439",
     "discoveredAt": "2026-11-04T17:31:20.293Z",
     "type": "shop"
-  },
-  {
-    "id": "holomatome-8302f495",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【10/24予約開始】儒烏風亭らでん「アニメイトラシック福岡天神」グランドオープン宣伝大使就任記念 カオミン先生描き下ろしグッズ発売",
-    "url": "https://merch-matome.com/raden-animate/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-04T15:37:56.383Z",
-    "type": "info"
   }
 ]
