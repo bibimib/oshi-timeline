@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-ff690aa7",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】hololive OFFICIAL CARD GAME オフィシャルホロカケース・オフィシャルホロカスリーブ 白上フブキ / 星街すいせい / 不知火フレア / 尾丸ポルカ / 黒上フブキ / ナイラ：26年3月19日発売",
+    "url": "https://merch-matome.com/holoca-supply-kingdom/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-19T17:46:38.665Z",
+    "type": "info"
+  },
+  {
     "id": "holomatome-079fff30",
     "sourceKey": "holomatome",
     "sourceLabel": "ホロまとめ",
@@ -2385,18 +2397,6 @@
     "price": "880",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_5.png?v=1793355343",
     "discoveredAt": "2026-11-04T17:31:22.243Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15482632995036",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive OFFICIAL CARD GAME エクストリーマーカップ25-26 Final オフィシャルダブルホロカケース",
-    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_exstreamercup25-26_doubleholocacase",
-    "price": "2200",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_3.png?v=1793355439",
-    "discoveredAt": "2026-11-04T17:31:20.293Z",
     "type": "shop"
   }
 ]
