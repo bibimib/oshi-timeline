@@ -1,5 +1,17 @@
 [
   {
+    "id": "holomatome-b94e1d40",
+    "sourceKey": "holomatome",
+    "sourceLabel": "ホロまとめ",
+    "sourceColor": "#FFD700",
+    "title": "【予約受付中】コンプティーク 2027年2月号 / いろはにほへっと あやふぶみ特集：27年1月8日発売",
+    "url": "https://merch-matome.com/comptiq2702/",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-21T19:17:33.857Z",
+    "type": "info"
+  },
+  {
     "id": "hololive-15653049467100",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "3300",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_8.png?v=1793354133",
     "discoveredAt": "2026-11-04T17:31:25.350Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15482503725276",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive OFFICIAL CARD GAME エクストリーマーカップ25-26 Final Tシャツ",
-    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_exstreamercup25-26_t-shirt",
-    "price": "4000",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_7.png?v=1793354581",
-    "discoveredAt": "2026-11-04T17:31:23.784Z",
     "type": "shop"
   }
 ]
