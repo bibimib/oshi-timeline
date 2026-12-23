@@ -1,5 +1,17 @@
 [
   {
+    "id": "vspo-15530439442619",
+    "sourceKey": "vspo",
+    "sourceLabel": "ぶいすぽっ！",
+    "sourceColor": "#FF69B4",
+    "title": "一ノ瀬うるは　誕生日記念2026",
+    "url": "https://store.vspo.jp/products/ichinoseuruha-birthday2026",
+    "price": "13500",
+    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/03_thumbnail_b9082638-3751-444e-a695-af0bdad35de8.png?v=1797232712",
+    "discoveredAt": "2026-12-23T16:06:34.504Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15653045534940",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "1500",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_13.png?v=1793356057",
     "discoveredAt": "2026-11-04T17:31:33.415Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15474960531676",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "hololive OFFICIAL CARD GAME エクストリーマーカップ25-26 Final オフィシャルホロカサイコロ・SP推しスキルマーカーセット",
-    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_exstreamercup25-26_diceandsposhiskillmarkerset",
-    "price": "1320",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_EXSTREAMER_post_sales_banner_JP_260930_ol_20.png?v=1793355944",
-    "discoveredAt": "2026-11-04T17:31:31.858Z",
     "type": "shop"
   }
 ]
