@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15699652509916",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "hololive Generation 0 Anniversary Parade -Celestial-",
+    "url": "https://shop.hololivepro.com/products/hololivegen0_anniversary_2026",
+    "price": "3850",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Gen0_AnniversaryParade_20-Celestial-_JP_261204_ol_2.png?v=1797813348",
+    "discoveredAt": "2026-12-25T14:29:38.780Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15700500152540",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": null,
     "discoveredAt": "2026-11-05T11:45:35.228Z",
     "type": "news"
-  },
-  {
-    "id": "vspo-15433357951163",
-    "sourceKey": "vspo",
-    "sourceLabel": "ぶいすぽっ！",
-    "sourceColor": "#FF69B4",
-    "title": "地崎ジラ 誕生日記念2026",
-    "url": "https://store.vspo.jp/products/jirajisaki-birthday2026",
-    "price": "12950",
-    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/01_ECThumbnail_c616b757-db9a-475d-9353-86f6086af319.png?v=1793171050",
-    "discoveredAt": "2026-11-05T07:33:12.138Z",
-    "type": "shop"
   }
 ]
