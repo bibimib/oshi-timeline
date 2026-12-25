@@ -1,5 +1,17 @@
 [
   {
+    "id": "vspo-15530441343163",
+    "sourceKey": "vspo",
+    "sourceLabel": "ぶいすぽっ！",
+    "sourceColor": "#FF69B4",
+    "title": "ぶいすぽっ！ 年末カウントダウン2026　ひつじクッションキーホルダー",
+    "url": "https://store.vspo.jp/products/vspo-countdown2026-key",
+    "price": "1000",
+    "image": "https://cdn.shopify.com/s/files/1/0629/4054/5211/files/76bce432a012fbbe008cb0ba979ad347.png?v=1797836989",
+    "discoveredAt": "2026-12-25T16:05:54.940Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530441441467",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/Zeta_1stEP_Banner02_261016.png?v=1793763036",
     "discoveredAt": "2026-11-07T15:07:26.397Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10102",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "「HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar」 名古屋公演！",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10102",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-07T01:30:00.261Z",
-    "type": "news"
   }
 ]
