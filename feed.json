@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15678968758492",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "戌神ころね レトロゲームっぽいグッズ",
+    "url": "https://shop.hololivepro.com/products/inugamikorone_retrogameinspiredmerch",
+    "price": "17050",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_Inugami_20Korone_Retro_20Game-Inspired_20Merch_banner_JP_1217_2.png?v=1797578603",
+    "discoveredAt": "2026-12-25T14:29:41.302Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15699652509916",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/261106_When_We_First_Met_JP_02.png?v=1793593553",
     "discoveredAt": "2026-11-06T10:36:06.251Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10100",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "【ファンクラブ限定 先着先行受付】 「星詠み ぱじゃまぱーてぃー Vol.2」＜大分公演＞",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10100",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-05T11:45:35.228Z",
-    "type": "news"
   }
 ]
