@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15648222937308",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "アソビ★まわり隊！のGURU★GROOVE 03",
+    "url": "https://shop.hololivepro.com/products/asobimawari-tai_gurugroove_03",
+    "price": "1870",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_GURU_GROOVE_03_banner_JP_261211_2.png?v=1797232668",
+    "discoveredAt": "2026-12-26T10:26:32.953Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15706758316252",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261109_FLOW_20GLOW_202nd_20Anniversary_20Audio_20Story_JP_02.png?v=1793784861",
     "discoveredAt": "2026-11-09T10:15:38.879Z",
     "type": "shop"
-  },
-  {
-    "id": "holomatome-2e839ef5",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【発売中】ときのそら スポーツ報知  2026年11月7日付",
-    "url": "https://merch-matome.com/sports-houchi261107/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-08T21:16:29.329Z",
-    "type": "info"
   }
 ]
