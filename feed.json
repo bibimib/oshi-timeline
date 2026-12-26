@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15706758316252",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "桃鈴ねね ご主人様へ♡ねねメイドからのプレゼント",
+    "url": "https://shop.hololivepro.com/products/momosuzunene_agiftformymaster",
+    "price": "19800",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/holo_MomosuzuNene_maid_banner_JP_261222_ol_2.png?v=1797929061",
+    "discoveredAt": "2026-12-26T10:26:31.235Z",
+    "type": "shop"
+  },
+  {
     "id": "vspo-15530441375931",
     "sourceKey": "vspo",
     "sourceLabel": "ぶいすぽっ！",
@@ -2385,18 +2397,6 @@
     "price": null,
     "image": null,
     "discoveredAt": "2026-11-08T21:16:29.329Z",
-    "type": "info"
-  },
-  {
-    "id": "holomatome-262fcc14",
-    "sourceKey": "holomatome",
-    "sourceLabel": "ホロまとめ",
-    "sourceColor": "#FFD700",
-    "title": "【発売中】ときのそら スポーツ報知  2026年11月8日付",
-    "url": "https://merch-matome.com/sports-houchi261108/",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-08T21:16:27.592Z",
     "type": "info"
   }
 ]
