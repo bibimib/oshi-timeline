@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15699786989788",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ホロライブ -Advent- ホラーボイス「終焉の揺り籠」",
+    "url": "https://shop.hololivepro.com/products/advent_horrorvoicedrama_childrenofthefalsegarden",
+    "price": "9500",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261227_CotFG_JP_2.png?v=1798095997",
+    "discoveredAt": "2026-12-27T09:32:03.981Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15648222937308",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "6000",
     "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261109_WhatCouldPossiblyGoWrong_JP_2.png?v=1793791443",
     "discoveredAt": "2026-11-09T10:15:41.603Z",
-    "type": "shop"
-  },
-  {
-    "id": "hololive-15500283183324",
-    "sourceKey": "hololive",
-    "sourceLabel": "ホロライブ",
-    "sourceColor": "#00A8E0",
-    "title": "FLOW GLOW 2周年記念ボイス",
-    "url": "https://shop.hololivepro.com/products/flowglow_anniversary_2nd_audiostory",
-    "price": "6500",
-    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20261109_FLOW_20GLOW_202nd_20Anniversary_20Audio_20Story_JP_02.png?v=1793784861",
-    "discoveredAt": "2026-11-09T10:15:38.879Z",
     "type": "shop"
   }
 ]
