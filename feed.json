@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-news-10118",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "【Radio】#016「2026年ベストバイ」公開！",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10118",
+    "price": null,
+    "image": null,
+    "discoveredAt": "2026-12-30T16:45:29.054Z",
+    "type": "news"
+  },
+  {
     "id": "hololive-15706155155676",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2386,17 +2398,5 @@
     "image": "https://hoshimachi-suisei-fc.jp/images/102/276/9680f8d988629368a0cca012e7fca.png",
     "discoveredAt": "2026-11-12T17:41:07.598Z",
     "type": "shop"
-  },
-  {
-    "id": "suisei-news-10103",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "「HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar」 福岡公演！",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/news/detail/10103",
-    "price": null,
-    "image": null,
-    "discoveredAt": "2026-11-12T01:13:42.904Z",
-    "type": "news"
   }
 ]
