@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15712586989788",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027 グッズ",
+    "url": "https://shop.hololivepro.com/products/holooutholoinandcountdownlive2026-2027_merch",
+    "price": "2860",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/Full_EC_006_top_JP_v1.png?v=1798122722",
+    "discoveredAt": "2026-12-31T10:42:52.682Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-news-10118",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "6500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/fc5/0c5ce1c3312c4e2de7c896cde3f85.jpg",
     "discoveredAt": "2026-11-12T17:41:09.742Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-86256",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "星街すいせい メジャーデビュー記念  レコード型ウォールアート",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-86256?ima=4107",
-    "price": "20000",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/276/9680f8d988629368a0cca012e7fca.png",
-    "discoveredAt": "2026-11-12T17:41:07.598Z",
     "type": "shop"
   }
 ]
