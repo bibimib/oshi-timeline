@@ -1,5 +1,17 @@
 [
   {
+    "id": "hololive-15664614736092",
+    "sourceKey": "hololive",
+    "sourceLabel": "ホロライブ",
+    "sourceColor": "#00A8E0",
+    "title": "ホロライブ 超ドドド級羊祭！ボイスドラマ",
+    "url": "https://shop.hololivepro.com/products/choudododosheepfest_audiodrama",
+    "price": "1500",
+    "image": "https://cdn.shopify.com/s/files/1/0529/2641/5045/files/20270101_ChouDODODOSheepFest_20Audio_20Drama_JP_02.png?v=1797469441",
+    "discoveredAt": "2027-01-01T19:59:03.702Z",
+    "type": "shop"
+  },
+  {
     "id": "hololive-15666355405020",
     "sourceKey": "hololive",
     "sourceLabel": "ホロライブ",
@@ -2385,18 +2397,6 @@
     "price": "1000",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/23d/7cab420546b7fd47ed438589d9edb.jpg",
     "discoveredAt": "2026-11-12T17:41:25.145Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-79482",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "『Once Upon a Stellar』ご当地たこやきキーホルダー〜名古屋〜",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-79482?ima=4107",
-    "price": "1000",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/4fa/95bdfb5982c89916b33a27ba47bfb.jpg",
-    "discoveredAt": "2026-11-12T17:41:23.163Z",
     "type": "shop"
   }
 ]
