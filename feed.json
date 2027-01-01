@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-86639",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "2027 New Year ポストカード",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-86639?ima=3528",
+    "price": "500",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/f52/b023a170fd5a4882751f2e690afa7.jpg",
+    "discoveredAt": "2027-01-01T18:35:33.275Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-86641",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "1000",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/41c/5c06b09748204b3ff76ed27c01acf.jpg",
     "discoveredAt": "2026-11-12T17:41:19.211Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-79479",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "すいちゃんとおでかけぬいぐるみ~Once Upon a Stellar~",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-79479?ima=4107",
-    "price": "4000",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/608/8670157905482c5ea54f54a0eaac8.jpg",
-    "discoveredAt": "2026-11-12T17:41:16.800Z",
     "type": "shop"
   }
 ]
