@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-86640",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "すいちゃんと一緒！BIG アクリルパネル",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-86640?ima=3528",
+    "price": "3500",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/8f7/6a896015edc24aca10f45c2bd1e8c.jpg",
+    "discoveredAt": "2027-01-01T18:35:30.734Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SET-SSZS-86638",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "6500",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/8b2/0eca8a8bca55fab9a944a7d1d97c9.jpg",
     "discoveredAt": "2026-11-12T17:41:14.815Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-79476",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "『Once Upon a Stellar』シンデレラT-Shirt (神戸公演)",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-79476?ima=4107",
-    "price": "6500",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/e1d/cfbbd401575a893a8fae702cb2252.jpg",
-    "discoveredAt": "2026-11-12T17:41:11.489Z",
     "type": "shop"
   }
 ]
