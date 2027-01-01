@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-86641",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "2027 New Year おみくじキーホルダー",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-86641?ima=3528",
+    "price": "2000",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/cf0/0cfbd728e58cae4ca17ba1dda264a.jpg",
+    "discoveredAt": "2027-01-01T18:35:32.051Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-86640",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "4000",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/608/8670157905482c5ea54f54a0eaac8.jpg",
     "discoveredAt": "2026-11-12T17:41:16.800Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-79478",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "『Once Upon a Stellar』シンデレラT-Shirt (福岡公演)",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-79478?ima=4107",
-    "price": "6500",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/8b2/0eca8a8bca55fab9a944a7d1d97c9.jpg",
-    "discoveredAt": "2026-11-12T17:41:14.815Z",
     "type": "shop"
   }
 ]
