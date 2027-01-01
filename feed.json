@@ -1,5 +1,17 @@
 [
   {
+    "id": "suisei-shop-SSZS-86642",
+    "sourceKey": "suisei",
+    "sourceLabel": "星詠み",
+    "sourceColor": "#FF8C00",
+    "title": "星街すいせい ペンライトポーチ",
+    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-86642?ima=3528",
+    "price": "6500",
+    "image": "https://hoshimachi-suisei-fc.jp/images/102/b74/f61a99c366f9f05f4b3160e7b1aac.jpg",
+    "discoveredAt": "2027-01-01T18:35:34.613Z",
+    "type": "shop"
+  },
+  {
     "id": "suisei-shop-SSZS-86639",
     "sourceKey": "suisei",
     "sourceLabel": "星詠み",
@@ -2385,18 +2397,6 @@
     "price": "1000",
     "image": "https://hoshimachi-suisei-fc.jp/images/102/fa4/71c4267ee1b97fd78598bf5dbed62.jpg",
     "discoveredAt": "2026-11-12T17:41:21.263Z",
-    "type": "shop"
-  },
-  {
-    "id": "suisei-shop-SSZS-79480",
-    "sourceKey": "suisei",
-    "sourceLabel": "星詠み",
-    "sourceColor": "#FF8C00",
-    "title": "『Once Upon a Stellar』ご当地たこやきキーホルダー〜横浜〜",
-    "url": "https://hoshimachi-suisei-fc.jp/s/hs/item/detail/SSZS-79480?ima=4107",
-    "price": "1000",
-    "image": "https://hoshimachi-suisei-fc.jp/images/102/41c/5c06b09748204b3ff76ed27c01acf.jpg",
-    "discoveredAt": "2026-11-12T17:41:19.211Z",
     "type": "shop"
   }
 ]
